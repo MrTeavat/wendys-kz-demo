@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wendy's KZ — скачать</title>
+<meta name="theme-color" content="#E2203A">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&family=Golos+Text:wght@400;500&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+  :root { --red:#E2203A; --blue:#1E9BD7; --cream:#FFF4E8; --navy:#172340; --muted:#5F6679; }
+  * { box-sizing:border-box; margin:0; padding:0 }
+  body { font-family:'Golos Text',system-ui,sans-serif; background:var(--cream); color:var(--navy); min-height:100vh; display:flex; flex-direction:column; align-items:center; }
+  .top { width:100%; background:var(--red); color:#fff; text-align:center; padding:36px 20px 28px; position:relative; }
+  .logo { font-family:'Yellowtail',cursive; font-size:56px; line-height:1; }
+  .sub { margin-top:6px; font-size:15px; opacity:.9 }
+  .stripes { height:10px; width:100%; background:repeating-linear-gradient(90deg,var(--blue) 0 10px,#fff 10px 20px); }
+  main { width:100%; max-width:440px; padding:24px 20px 40px; }
+  .icon { width:88px; height:88px; border-radius:22px; display:block; margin:-64px auto 16px; box-shadow:0 8px 24px rgba(0,0,0,.18); position:relative; }
+  h1 { font-family:'Rubik',sans-serif; font-size:24px; text-align:center; }
+  p.lead { text-align:center; color:var(--muted); margin-top:6px; line-height:1.45 }
+  .btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; height:58px; border-radius:999px; background:var(--red); color:#fff; font-family:'Rubik',sans-serif; font-size:18px; text-decoration:none; margin-top:22px; box-shadow:0 8px 22px rgba(226,32,58,.3) }
+  .btn.alt { background:#fff; color:var(--navy); box-shadow:0 0 0 1.5px rgba(23,35,64,.12); font-size:16px; height:52px; margin-top:12px }
+  .card { background:#fff; border-radius:20px; padding:18px; margin-top:20px; box-shadow:0 0 0 1px rgba(23,35,64,.05),0 4px 14px rgba(23,35,64,.06) }
+  .card h2 { font-family:'Rubik',sans-serif; font-size:16px; margin-bottom:10px }
+  ol { padding-left:20px; line-height:1.7 }
+  .warn { background:#FFF7D6; border-radius:16px; padding:14px; margin-top:18px; font-size:15px; line-height:1.45 }
+  .hide { display:none }
+  .foot { text-align:center; color:var(--muted); font-size:12px; margin-top:22px; line-height:1.5 }
+  .ios-share { display:inline-block; width:18px; height:18px; vertical-align:-3px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="logo">Wendy’s</div>
+    <div class="sub">Своё приложение для Казахстана · концепт</div>
+  </div>
+  <div class="stripes"></div>
+  <main>
+    <img class="icon" src="../apple-touch-icon.png" alt="">
+    <h1>Wendy’s KZ</h1>
+    <p class="lead">Заказ без очереди, Венди подберёт комбо, баллы Wendy’s Club, қазақша / русский.</p>
+
+    <!-- Android -->
+    <section id="android" class="hide">
+      <a class="btn" href="https://expo.dev/artifacts/eas/CO0UHiLtdf-3Y3wSMQIWVuj-4K12CGugQk2geVf41J4.apk">⬇ Скачать приложение</a>
+      <a class="btn alt" href="../">Или открыть в браузере</a>
+      <div class="card"><h2>Как установить</h2>
+        <ol><li>Нажмите «Скачать приложение»</li><li>Откройте скачанный файл</li><li>Разрешите установку из браузера, если телефон спросит</li></ol>
+      </div>
+    </section>
+
+    <!-- iPhone -->
+    <section id="ios" class="hide">
+      <div id="inapp" class="warn hide">⚠️ Ссылка открыта внутри приложения (Telegram, Instagram…). Нажмите <b>⋯</b> → <b>«Открыть в Safari»</b>, чтобы добавить Wendy’s на экран.</div>
+      <a class="btn" href="../">Открыть Wendy’s KZ</a>
+      <div class="card"><h2>Поставить на экран «Домой»</h2>
+        <ol><li>Откройте приложение в <b>Safari</b></li>
+          <li>Нажмите <b>«Поделиться»</b>
+            <svg class="ios-share" viewBox="0 0 24 24" fill="none" stroke="#1E9BD7" stroke-width="2"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg></li>
+          <li>Выберите <b>«На экран „Домой“»</b></li></ol>
+        <p style="color:var(--muted);margin-top:8px;font-size:14px">Появится иконка Wendy’s — открывается на весь экран, как приложение.</p>
+      </div>
+    </section>
+
+    <!-- Компьютер -->
+    <section id="desktop" class="hide">
+      <a class="btn" href="../">Открыть веб-версию</a>
+      <a class="btn alt" href="https://expo.dev/artifacts/eas/CO0UHiLtdf-3Y3wSMQIWVuj-4K12CGugQk2geVf41J4.apk">Скачать APK для Android</a>
+      <p class="foot">Откройте эту страницу с телефона — она сама предложит нужный вариант.</p>
+    </section>
+
+    <p class="foot">Концепт для Wendy’s Kazakhstan. Не официальный продукт Wendy’s.<br>Оплата в демо не списывается.</p>
+  </main>
+<script>
+  var ua = navigator.userAgent || ''
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+  var android = /Android/i.test(ua)
+  var inapp = /Telegram|Instagram|FBAN|FBAV|Line\//i.test(ua) || (ios && !/Safari/i.test(ua))
+  document.getElementById(ios ? 'ios' : android ? 'android' : 'desktop').classList.remove('hide')
+  if (ios && inapp) document.getElementById('inapp').classList.remove('hide')
+</script>
+</body>
+</html>
